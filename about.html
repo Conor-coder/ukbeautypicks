@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About UK Beauty Picks | Honest Beauty Recommendations</title>
+  <meta name="description" content="About UK Beauty Picks — honest, researched beauty product recommendations for UK women, focused on Amazon UK products that genuinely deliver results.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://conor-coder.github.io/ukbeautypicks/about.html">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="nav scrolled" id="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">💄 UK Beauty Picks</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="blog/index.html">Reviews</a></li>
+        <li><a href="about.html" style="color:var(--primary)">About</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <header class="page-header">
+    <div class="container">
+      <span class="section-label">About Us</span>
+      <h1>About UK Beauty Picks</h1>
+      <p style="color:var(--text-muted); font-size:1.05rem; max-width:540px; margin:14px auto 0;">Honest beauty recommendations for UK women — no sponsored posts, no hype, just products that genuinely work.</p>
+    </div>
+  </header>
+
+  <div class="page-body">
+
+    <h2>What We Do</h2>
+    <p>UK Beauty Picks is an independent beauty review site focused on Amazon UK product recommendations for UK women aged 18–45. We research skincare, makeup, and beauty products using real ingredient analysis, UK customer reviews, dermatologist guidance, and practical testing — then write honest, jargon-free guides to help you make better buying decisions.</p>
+    <p>Every product we feature is available on Amazon UK with current UK pricing. We don't recommend products we haven't researched thoroughly, and we never accept payment to feature a product.</p>
+
+    <h2>Why We Focus on Amazon UK</h2>
+    <p>Amazon UK offers several advantages that make it the right platform for our recommendations:</p>
+    <ul>
+      <li>Verified purchase reviews from UK customers, often numbering in the thousands</li>
+      <li>Fast, reliable delivery across the UK including Prime next-day options</li>
+      <li>Consistent product authenticity — particularly important for skincare and cosmetics</li>
+      <li>Easy returns if a product doesn't work for you</li>
+      <li>UK-calibrated pricing without currency conversion</li>
+    </ul>
+
+    <h2>Our Affiliate Relationship with Amazon</h2>
+    <p>UK Beauty Picks participates in the Amazon Associates programme, an affiliate advertising programme that allows us to earn a small commission when you purchase products through our links — at no extra cost to you.</p>
+    <p>This commission is how we sustain the site and continue writing free, independent content. It does not influence our recommendations. If a product isn't worth your money, we won't recommend it — even if we'd earn commission on it.</p>
+    <p>All affiliate links are clearly labelled throughout the site and our <a href="privacy-policy.html#affiliate">full affiliate disclosure</a> is available in our privacy policy.</p>
+
+    <h2>Our Editorial Approach</h2>
+    <p>We research every product before writing about it. Our process includes:</p>
+    <ul>
+      <li>Ingredient analysis — what's in the formula and what the evidence says about each ingredient</li>
+      <li>Review analysis — reading through the most helpful UK Amazon reviews to identify consistent patterns in real-world results</li>
+      <li>Dermatologist guidance — referencing published guidance from UK dermatology organisations where relevant</li>
+      <li>Comparison research — understanding how a product performs relative to its direct competitors at the same or different price points</li>
+    </ul>
+
+    <h2>Contact</h2>
+    <p>For questions about our content, product suggestions, or anything else, you can reach us at <a href="mailto:hello@ukbeautypicks.co.uk">hello@ukbeautypicks.co.uk</a>.</p>
+
+  </div>
+
+  <section style="padding:48px 0 72px; border-top:1px solid var(--border); background:var(--bg-2);">
+    <div class="container">
+      <div class="cta-banner fade-in">
+        <span class="section-label">Start Reading</span>
+        <h2>Browse Our Beauty Reviews</h2>
+        <p>Five in-depth guides to the best beauty products available on Amazon UK right now.</p>
+        <a href="blog/index.html" class="btn-primary">See All Reviews →</a>
+      </div>
+    </div>
+  </section>
+
+  <footer><div class="container"><div class="footer-grid"><div class="footer-brand"><a href="index.html" class="footer-logo">💄 UK Beauty Picks</a><p>Honest beauty recommendations for UK women.</p></div><div class="footer-col"><h4>Reviews</h4><ul><li><a href="blog/best-sheet-masks-uk.html">Sheet Masks</a></li><li><a href="blog/best-mascara-uk.html">Mascara</a></li><li><a href="blog/best-eyebrow-dye-uk.html">Brow Dye</a></li><li><a href="blog/best-moisturiser-dry-skin-uk.html">Moisturisers</a></li><li><a href="blog/best-spot-patches-uk.html">Spot Patches</a></li></ul></div><div class="footer-col"><h4>Site</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li></ul></div><div class="footer-col"><h4>Legal</h4><ul><li><a href="privacy-policy.html">Privacy Policy</a></li><li><a href="privacy-policy.html#affiliate">Affiliate Disclosure</a></li></ul></div></div><div class="footer-bottom"><p>© 2026 UK Beauty Picks. Affiliate links to Amazon UK.</p><a href="#">Back to top ↑</a></div></div></footer>
+
+  <script>
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', () => nav.classList.toggle('scrolled', window.scrollY > 50), {passive:true});
+    const toggle = document.getElementById('navToggle'); const links = document.getElementById('navLinks');
+    toggle.addEventListener('click', () => links.classList.toggle('open'));
+    const obs = new IntersectionObserver(entries => entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } }), {threshold:0.1});
+    document.querySelectorAll('.fade-in').forEach(el => obs.observe(el));
+  </script>
+</body>
+</html>
